@@ -8,4 +8,4 @@ The published policy is in [index.html](index.html). It covers the Android phone
 
 Last updated: 2 October 2026.
 
-Support: [support@peakhabit.com](mailto:support@peakhabit.com)
+Support: [support@peakhabitstudio.com](mailto:support@peakhabitstudio.com)
